@@ -1,0 +1,94 @@
+From e1e2b2201c7e73a1b90f848556c3c4b975068d59 Mon Sep 17 00:00:00 2001
+From: LIVSKY <noreply@anthropic.com>
+Date: Tue, 1 Dec 2026 11:14:38 +0100
+Subject: [PATCH] Remove agency name from header, footer and alt texts
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_017J1cxH4SiW88AZD1D5tdwh
+---
+ index.html |  8 ++++----
+ style.css  | 14 +++++++-------
+ 2 files changed, 11 insertions(+), 11 deletions(-)
+
+diff --git a/index.html b/index.html
+index b52feee..2a2ebe0 100644
+--- a/index.html
++++ b/index.html
+@@ -26,9 +26,9 @@
+ <div class="progress"></div>
+ 
+ <header class="top">
+-  <a class="brand" href="#debut"><img src="img/mascot/head.svg" alt="" width="27" height="24"><span>LIVSKY</span></a>
++  <a class="brand" href="#debut"><img src="img/mascot/head.svg" alt="" width="27" height="24"><span>Audit ATB Groupe</span></a>
+   <span class="doc">Technique &amp; SEO · usage interne</span>
+-  <span class="client">ATB Groupe · audit</span>
++  <span class="client">atbgroupe.com</span>
+ </header>
+ 
+ <nav class="dots" aria-label="Sections">
+@@ -77,7 +77,7 @@
+       </div>
+         <a class="btn rv d4" href="#constat">Voir le constat</a>
+       </div>
+-      <div class="mascot rv d2"><img src="img/mascot/startie.svg" alt="Startie, la mascotte LIVSKY : une étoile noire à cravate bleue" width="320" height="345"></div>
++      <div class="mascot rv d2"><img src="img/mascot/startie.svg" alt="La mascotte : une étoile noire à cravate bleue" width="320" height="345"></div>
+     </div>
+   </div>
+ </section>
+@@ -552,7 +552,7 @@
+     </div>
+     <img class="foot-mascot" src="img/mascot/startie.svg" alt="" width="220" height="237" loading="lazy">
+   </div>
+-  <div class="wrap foot-bar"><span class="foot-logo"><img src="img/mascot/head.svg" alt="" width="27" height="24">LIVSKY</span><span>Préparé par l'équipe LIVSKY pour ATB Groupe</span></div>
++  <div class="wrap foot-bar"><span class="foot-logo"><img src="img/mascot/head.svg" alt="" width="27" height="24">Audit ATB Groupe</span><span>Technique + SEO + IA · document de travail interne</span></div>
+ </footer>
+ 
+ <script src="app.js" defer></script>
+diff --git a/style.css b/style.css
+index d92e53b..a01936b 100644
+--- a/style.css
++++ b/style.css
+@@ -1,8 +1,8 @@
+-/* Audit ATB Groupe — habillage LIVSKY v4 (maquette « Site LIVSKY », nov. 2026) :
++/* Audit ATB Groupe — habillage v4 (nov. 2026) :
+    page blanche, encre #000715, accent bleu #35ABFF → #9ED7FF, cartes noires
+    (dégradé radial #313131 → #000), Inter + Onest, mascotte Startie. */
+-@font-face { font-family: 'Inter LIVSKY'; src: url(fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+-@font-face { font-family: 'Onest LIVSKY'; src: url(fonts/onest-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
++@font-face { font-family: 'Inter Var'; src: url(fonts/inter-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
++@font-face { font-family: 'Onest Var'; src: url(fonts/onest-latin-wght-normal.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+ :root {
+   --ink: #000715; --ink-2: rgba(0, 7, 21, .78); --muted: rgba(0, 7, 21, .6);
+   --blue: #35abff; --blue-light: #9ed7ff; --acc-ink: #1d8fe0;
+@@ -12,8 +12,8 @@
+   --line-dark: rgba(255, 255, 255, .1);
+   --good: #45d18f; --bad: #ff6b6b; --mid: #f2b84b;
+   --radius: 28px; --wrap: 1040px;
+-  --font: 'Inter LIVSKY', system-ui, -apple-system, 'Segoe UI', sans-serif;
+-  --display: 'Onest LIVSKY', 'Inter LIVSKY', system-ui, sans-serif;
++  --font: 'Inter Var', system-ui, -apple-system, 'Segoe UI', sans-serif;
++  --display: 'Onest Var', 'Inter Var', system-ui, sans-serif;
+   --ease: cubic-bezier(.22, 1, .36, 1);
+ }
+ * { box-sizing: border-box; }
+@@ -29,7 +29,7 @@ code { font-family: ui-monospace, 'SF Mono', Consolas, monospace; font-size: .88
+ ::selection { background: #cbe8ff; color: var(--ink); }
+ .burst { display: block; position: absolute; pointer-events: none; z-index: 0; }
+ 
+-/* ---------- header (pilules comme sur livsky) ---------- */
++/* ---------- header (pilules ) ---------- */
+ .progress { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--grad); z-index: 60; }
+ .top { position: fixed; top: 0; left: 0; right: 0; z-index: 50; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px max(20px, calc((100% - var(--wrap)) / 2)) 12px; background: rgba(255, 255, 255, .55); backdrop-filter: blur(14px) saturate(150%); -webkit-backdrop-filter: blur(14px) saturate(150%); box-shadow: 0 1px 0 rgba(0, 7, 21, .05); }
+ .brand { display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 16px 0 12px; border-radius: 999px; background: #fff; box-shadow: inset 0 0 0 1.5px var(--blue); font-family: var(--display); font-weight: 700; font-size: 17px; letter-spacing: -.01em; text-decoration: none; }
+@@ -204,7 +204,7 @@ ol.steps li::before { content: '0' counter(st); position: absolute; left: 0; top
+ .qlist li:first-child { border-top: none; }
+ .qlist li::before { content: '?'; position: absolute; left: 0; top: 13px; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 700; color: var(--ink); background: var(--grad); }
+ 
+-/* ---------- pied de page : bandeau encre comme le bloc contact livsky ---------- */
++/* ---------- pied de page : bandeau encre  ---------- */
+ .foot { position: relative; margin-top: 63px; padding: 90px 24px 28px; background: var(--ink); color: #fff; overflow: hidden; }
+ .foot .wrap { z-index: 1; }
+ .foot h2 { color: #fff; margin-top: 10px; }
+-- 
+2.43.0
+
