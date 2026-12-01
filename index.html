@@ -6,18 +6,29 @@
 <title>ATB Groupe — Audit technique &amp; SEO du site</title>
 <meta name="description" content="Audit interne du site atbgroupe.com : technique, performance, référencement Google et visibilité dans les IA. Constat, propositions, preuves.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="icon" href="img/mascot/stand.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/Manrope-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="img/mascot/head.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="burst-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#35ABFF"/><stop offset="1" stop-color="#9ED7FF"/></linearGradient>
+    <linearGradient id="ribbon-g" gradientUnits="userSpaceOnUse" x1="0" y1="420" x2="1200" y2="40">
+      <stop offset="0%" stop-color="#071E38"/><stop offset="11%" stop-color="#07365C"/><stop offset="15%" stop-color="#064878"/><stop offset="30%" stop-color="#008AC7"/><stop offset="40%" stop-color="#41D5FF"/><stop offset="44%" stop-color="#CEF8FF"/><stop offset="47%" stop-color="#86ECFF"/><stop offset="50%" stop-color="#086694"/><stop offset="55%" stop-color="#062B4D"/><stop offset="64%" stop-color="#075A8A"/><stop offset="76%" stop-color="#12B5F1"/><stop offset="83%" stop-color="#94EEFF"/><stop offset="87%" stop-color="#D9FAFF"/><stop offset="91%" stop-color="#22B8ED"/><stop offset="100%" stop-color="#073D67"/>
+    </linearGradient>
+    <symbol id="burst" viewBox="0 0 200 200"><path d="M108 0 116 66 164 22 134 80 200 70 140 104 192 150 124 126 122 200 98 132 58 186 74 122 0 132 62 98 10 52 78 72 62 10 96 64Z" fill="url(#burst-g)"/></symbol>
+  </defs>
+</svg>
+
 <div class="progress"></div>
 
 <header class="top">
-  <a class="brand" href="#debut"><img src="img/mascot/stand.svg" alt="" width="20" height="22">Audit ATB Groupe</a>
+  <a class="brand" href="#debut"><img src="img/mascot/head.svg" alt="" width="27" height="24"><span>LIVSKY</span></a>
   <span class="doc">Technique &amp; SEO · usage interne</span>
-  <span class="client">atbgroupe.com</span>
+  <span class="client">ATB Groupe · audit</span>
 </header>
 
 <nav class="dots" aria-label="Sections">
@@ -48,20 +59,26 @@
 
 <!-- 1. DEBUT -->
 <section class="hero" id="debut">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="duo rv">Audit interne · technique + référencement + IA</span>
-      <h1 class="rv d1">Le site ATB Groupe<span class="lt">est solide côté métier, invisible côté recherche</span></h1>
-      <p class="sub rv d2">Ce document répond au brief : technologies, vitesse, référencement Google, visibilité dans ChatGPT et les aperçus IA, structure du contenu, limites techniques. Chaque constat est suivi d'une proposition avec son intérêt, sa difficulté et son bénéfice attendu. Pas de refonte du design — le site a été refait récemment, on corrige le fonctionnement.</p>
+  <div class="wrap hero-top">
+    <span class="duo rv">Audit interne · technique + référencement + IA</span>
+    <h1 class="rv d1">Le site ATB Groupe<span class="lt">est solide côté métier, invisible côté recherche</span></h1>
+    <p class="sub rv d2">Ce document répond au brief : technologies, vitesse, référencement Google, visibilité dans ChatGPT et les aperçus IA, structure du contenu, limites techniques. Chaque constat est suivi d'une proposition avec son intérêt, sa difficulté et son bénéfice attendu. Pas de refonte du design — le site a été refait récemment, on corrige le fonctionnement.</p>
+  </div>
+  <div class="hero-stage">
+    <svg class="ribbon" viewBox="0 0 1280 560" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150C260 205 610 235 800 120C880 70 930 30 980 0H1280V430C1020 480 760 540 520 552C330 562 160 548 0 520Z" fill="url(#ribbon-g)"/></svg>
+    <svg class="burst burst-hero" aria-hidden="true"><use href="#burst"/></svg>
+    <div class="wrap hero-grid">
+      <div>
       <div class="hstats">
         <div class="dark rv d2"><b class="grad">3</b><span>requêtes où Google affiche le site (sur ~1 900 pour le leader du secteur)</span></div>
         <div class="dark rv d2"><b class="grad">≈ 7</b><span>visiteurs/mois venus de la recherche, estimation Ahrefs</span></div>
         <div class="dark rv d3"><b class="grad">48–64</b><span>score de vitesse mobile sur 100 (Google), objectif 90+</span></div>
         <div class="dark rv d3"><b class="grad">0–6</b><span>difficulté Ahrefs des requêtes du secteur — la concurrence ne fait presque pas de SEO</span></div>
       </div>
-      <a class="btn rv d4" href="#constat">Voir le constat</a>
+        <a class="btn rv d4" href="#constat">Voir le constat</a>
+      </div>
+      <div class="mascot rv d2"><img src="img/mascot/startie.svg" alt="Startie, la mascotte LIVSKY : une étoile noire à cravate bleue" width="320" height="345"></div>
     </div>
-    <div class="mascot rv d2"><img src="img/mascot/stand.svg" alt="Маскот LIVSKY: чёрная звезда в галстуке" width="327" height="353"></div>
   </div>
 </section>
 
@@ -73,13 +90,16 @@
     <div class="line"></div>
 
     <div class="grid g3">
-      <div class="dark kpi bad rv"><span class="k">Requêtes indexées</span><b>3</b><p>"atb groupe", "moteur atb", "analyse vibratoire spectrale". Le leader du secteur (Motralec) en a 1 900.</p></div>
-      <div class="dark kpi bad rv d1"><span class="k">Top 3 Google</span><b>2</b><p>Les deux positions sont des requêtes de marque, pas de service. Le leader en a 748.</p></div>
-      <div class="dark kpi bad rv d2"><span class="k">Mentions dans les réponses IA</span><b>1</b><p>Base Ahrefs. Le leader en a 1 400.</p></div>
+      <div class="dark kpi bad rv"><img class="gi" src="img/icons/search.webp" alt="" width="72" height="72" loading="lazy"><span class="k">Requêtes indexées</span><b>3</b><p>"atb groupe", "moteur atb", "analyse vibratoire spectrale". Le leader du secteur (Motralec) en a 1 900.</p></div>
+      <div class="dark kpi bad rv d1"><img class="gi" src="img/icons/chart.webp" alt="" width="72" height="72" loading="lazy"><span class="k">Top 3 Google</span><b>2</b><p>Les deux positions sont des requêtes de marque, pas de service. Le leader en a 748.</p></div>
+      <div class="dark kpi bad rv d2"><img class="gi" src="img/icons/chat.webp" alt="" width="72" height="72" loading="lazy"><span class="k">Mentions dans les réponses IA</span><b>1</b><p>Base Ahrefs. Le leader en a 1 400.</p></div>
     </div>
 
-    <div class="dark verdict rv" style="margin-top:16px">
+    <div class="peek-host v-host rv">
+      <img class="peek" src="img/mascot/peek.svg" alt="" width="120" height="103" loading="lazy">
+    <div class="dark verdict">
       <p><b>En clair :</b> quand un acheteur tape « réparation moteur électrique » ou « bobinage moteur » + sa ville, Google n'a rien à montrer d'ATB — alors que l'entreprise a 4 agences, un stock de plus de 2 000 moteurs et des certifications que la concurrence n'a pas. Le problème n'est pas le design ni la réputation : c'est qu'aucune page du site ne répond à ces questions, et que Google ne comprend pas bien ce qu'il a sous les yeux (pas de balise titre/description correcte, pas de carte du site, des adresses qui changent et finissent en erreur 404).</p>
+    </div>
     </div>
 
     <h3 class="rv sub-h" style="margin-top:36px">Par ville (Google Maps, résultats Google.fr et ChatGPT)</h3>
@@ -99,6 +119,7 @@
 <!-- 3. CONCURRENCE -->
 <section id="concurrence">
   <div class="wrap">
+    <svg class="burst b-r" aria-hidden="true"><use href="#burst"/></svg>
     <span class="tag rv">Qui est devant et pourquoi</span>
     <h2 class="rv">La barre est basse<span class="lt">les leaders gagnent avec des pages simples</span></h2>
     <div class="line"></div>
@@ -144,6 +165,7 @@
 <section id="technique">
   <div class="wrap">
     <span class="tag rv">Partie 1 — Technique &amp; performance</span>
+    <img class="side-mascot rv" src="img/mascot/head.svg" alt="" width="150" height="136" loading="lazy">
     <h2 class="rv">Ce qui tourne sous le capot<span class="lt">et ce qui ralentit la page</span></h2>
     <div class="line"></div>
 
@@ -226,6 +248,7 @@
 <!-- 5. SEO & IA (PARTIE 2) -->
 <section id="seo">
   <div class="wrap">
+    <svg class="burst b-r" aria-hidden="true"><use href="#burst"/></svg>
     <span class="tag rv">Partie 2 — Référencement Google &amp; visibilité IA</span>
     <h2 class="rv">Ce que Google et les IA<span class="lt">voient réellement du site</span></h2>
     <div class="line"></div>
@@ -294,6 +317,7 @@
     <span class="tag rv">Ce qu'on propose</span>
     <h2 class="rv">Dix propositions concrètes<span class="lt">dans le design actuel, sans refonte</span></h2>
     <div class="line"></div>
+    <img class="side-mascot tall rv" src="img/mascot/startie.svg" alt="" width="150" height="162" loading="lazy">
     <p class="lead rv">Classées par difficulté (faible : quelques heures à 2 jours / moyenne : 3 à 7 jours / continu : contenu à produire régulièrement) et par bénéfice attendu sur les demandes entrantes.</p>
 
     <div class="tablewrap rv" style="margin-top:4px">
@@ -366,6 +390,7 @@
 <!-- 6bis. ARTICLES (detail de la proposition 10) -->
 <section id="articles">
   <div class="wrap">
+    <svg class="burst b-r" aria-hidden="true"><use href="#burst"/></svg>
     <span class="tag rv">Proposition 10, en détail</span>
     <h2 class="rv">Articles-guides<span class="lt">ce qui amène l'essentiel du trafic chez le leader du secteur</span></h2>
     <div class="line"></div>
@@ -373,7 +398,7 @@
 
     <div class="grid g2 how-art">
       <div class="dark card rv">
-        <h3>Comment on les écrit</h3>
+        <img class="gi" src="img/icons/idea.webp" alt="" width="72" height="72" loading="lazy"><h3>Comment on les écrit</h3>
         <ul class="ok">
           <li><b>Sous les vraies questions.</b> Titre et intertitres construits autour de ce que les clients tapent dans la recherche, pas autour du vocabulaire interne.</li>
           <li><b>Réponse courte en premier.</b> C'est ce qui permet à Google et aux IA de reprendre l'extrait directement dans leurs réponses.</li>
@@ -382,7 +407,7 @@
         </ul>
       </div>
       <div class="dark card rv d1">
-        <h3>Comment on démarre</h3>
+        <img class="gi" src="img/icons/rocket.webp" alt="" width="72" height="72" loading="lazy"><h3>Comment on démarre</h3>
         <ol class="steps">
           <li><b>D'abord 4 à 8 sujets prioritaires.</b> Ceux qui sont le plus proches d'une demande de devis.</li>
           <li><b>On regarde ce qui marche.</b> Quels articles Google indexe, lesquels ramènent du trafic vers les pages services.</li>
@@ -431,6 +456,7 @@
 <!-- 7. PREUVES -->
 <section id="preuves">
   <div class="wrap">
+    <svg class="burst b-l" aria-hidden="true"><use href="#burst"/></svg>
     <span class="tag rv">Captures d'écran</span>
     <h2 class="rv">Ce que les outils montrent<span class="lt">directement, sans interprétation</span></h2>
     <div class="line"></div>
@@ -467,26 +493,28 @@
 <!-- 8. BESOINS -->
 <section id="besoins">
   <div class="wrap">
+    <svg class="burst b-r" aria-hidden="true"><use href="#burst"/></svg>
     <span class="tag rv">Ce dont on a besoin</span>
     <h2 class="rv">Pour avancer<span class="lt">accès et quelques réponses</span></h2>
     <div class="line"></div>
     <div class="grid g2">
       <div class="dark need rv">
         <span class="nn">1</span>
-        <div><b>Accès Joomla et hébergement</b><p>Ou le contact du prestataire actuel si quelqu'un d'autre gère déjà le site.</p></div>
+        <div><img class="gi gi-sm" src="img/icons/gear.webp" alt="" width="56" height="56" loading="lazy"><b>Accès Joomla et hébergement</b><p>Ou le contact du prestataire actuel si quelqu'un d'autre gère déjà le site.</p></div>
       </div>
       <div class="dark need rv d1">
         <span class="nn">2</span>
-        <div><b>Compte Google de l'entreprise</b><p>Pour créer Search Console et vérifier/corriger les fiches Google Maps des 4 agences.</p></div>
+        <div><img class="gi gi-sm" src="img/icons/search.webp" alt="" width="56" height="56" loading="lazy"><b>Compte Google de l'entreprise</b><p>Pour créer Search Console et vérifier/corriger les fiches Google Maps des 4 agences.</p></div>
       </div>
       <div class="dark need rv d1">
         <span class="nn">3</span>
-        <div><b>Ahrefs et un suivi de position</b><p>Accès existant ou un abonnement (Ahrefs à partir de 129 $/mois) pour suivre l'évolution dans la durée.</p></div>
+        <div><img class="gi gi-sm" src="img/icons/target.webp" alt="" width="56" height="56" loading="lazy"><b>Ahrefs et un suivi de position</b><p>Accès existant ou un abonnement (Ahrefs à partir de 129 $/mois) pour suivre l'évolution dans la durée.</p></div>
       </div>
     </div>
 
     <h3 class="rv sub-h" style="margin-top:40px">Réponses à trancher avant d'écrire les pages</h3>
-    <ul class="qlist rv">
+    <div class="peek-host q-host rv"><img class="peek" src="img/mascot/peek.svg" alt="" width="120" height="103" loading="lazy">
+    <ul class="qlist">
       <li>Année de fondation exacte — quelle ancienneté afficher partout (le site dit actuellement 30, 40, 60 et 70 ans selon la page) ?</li>
       <li>Stock exact : gamme de puissance et nombre de moteurs en stock ?</li>
       <li>Existe-t-il une astreinte 24h/24 et 7j/7, avec quel numéro ?</li>
@@ -495,6 +523,7 @@
       <li>Quels clients ou secteurs peut-on citer ? 3 à 5 exemples de chantiers avec photos ?</li>
       <li>Numéros et dates des certificats MASE, Saqr-ATEX, ABB ?</li>
     </ul>
+    </div>
   </div>
 </section>
 
@@ -505,15 +534,25 @@
     <h2 class="rv">Qui a fait cet audit<span class="lt">et avec quels outils</span></h2>
     <div class="line"></div>
     <div class="dark card rv" style="margin-top:10px;max-width:640px">
-      <h3>Partie technique</h3>
+      <img class="gi" src="img/icons/dev.webp" alt="" width="72" height="72" loading="lazy"><h3>Partie technique</h3>
       <p>Réalisée en interne : lecture du code de la page, Chrome DevTools (Réseau, Performance), Google PageSpeed Insights, securityheaders.com et le validateur W3C. Toutes les captures de la section précédente viennent de ces outils, sur le site en production.</p>
     </div>
     <p class="note2 rv" style="margin-top:18px">Ce que ce document ne couvre pas : l'accès à Search Console et à la statistique réelle du site (proposition 1 justement), et tout ce qui touche au planning ou au chiffrage du temps de travail — on en reparle séparément une fois les propositions passées en revue ensemble.</p>
   </div>
 </section>
 
-<footer>
-  <b>Audit ATB Groupe</b> · technique + SEO + IA · document de travail interne
+<footer class="foot">
+  <svg class="burst f-b1" aria-hidden="true"><use href="#burst"/></svg>
+  <svg class="burst f-b2" aria-hidden="true"><use href="#burst"/></svg>
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-k">Document de travail interne</p>
+      <h2>Audit ATB Groupe<span class="lt">technique + SEO + IA</span></h2>
+      <a class="btn" href="#propositions">Revoir les propositions</a>
+    </div>
+    <img class="foot-mascot" src="img/mascot/startie.svg" alt="" width="220" height="237" loading="lazy">
+  </div>
+  <div class="wrap foot-bar"><span class="foot-logo"><img src="img/mascot/head.svg" alt="" width="27" height="24">LIVSKY</span><span>Préparé par l'équipe LIVSKY pour ATB Groupe</span></div>
 </footer>
 
 <script src="app.js" defer></script>
