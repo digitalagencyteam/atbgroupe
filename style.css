@@ -134,8 +134,12 @@ tr.sum td { background: rgba(167,124,255,.16); }
 .chips span.off { background: rgba(255,106,106,.12); color: var(--bad); border-color: rgba(255,106,106,.25); }
 .chips span.on { background: rgba(69,201,138,.14); color: var(--good); border-color: rgba(69,201,138,.3); }
 .chips span.prio { background: var(--grad); color: #0b0b0f; border-color: transparent; font-weight: 800; }
-.callout { margin-top: 16px; padding: 16px 18px; border-radius: 16px; background: rgba(167,124,255,.14); border: 1px solid rgba(167,124,255,.28); font-size: 14px; color: rgba(255,255,255,.82); }
-.callout b { color: var(--acc-on-dark); }
+/* .callout vit sur la page claire par défaut ; à l'intérieur d'une carte .dark
+   (texte clair sur fond quasi noir), on bascule vers la variante claire. */
+.callout { margin-top: 16px; padding: 16px 18px; border-radius: 16px; background: rgba(167,124,255,.12); border: 1px solid rgba(167,124,255,.3); font-size: 14px; color: var(--ink-2); }
+.callout b { color: var(--acc-ink); }
+.dark .callout { background: rgba(167,124,255,.16); border-color: rgba(167,124,255,.32); color: rgba(255,255,255,.82); }
+.dark .callout b { color: var(--acc-on-dark); }
 
 /* articles-guides */
 .how-art { margin-top: 32px; }
